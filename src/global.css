@@ -1,0 +1,19 @@
+/* costomed styles */
+:root {
+    --yelllow : #F17228 ;
+    --lightyellow : #FFB30E ; 
+}
+.yellow{
+    color: var(--yelllow);
+}
+
+@media (min-width: 768px){
+    .custom-flex{
+        flex-direction: column;
+    }
+}
+.color-test{
+    background-color: blue;
+}
+
+  /* <!-- <h1 class="text-cyan-50 text-7xl">میل به غذا خوردن داری؟</h1> --> */
